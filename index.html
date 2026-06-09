@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="InAmigos Foundation - A non-profit organization committed to education, women empowerment, environmental sustainability, animal welfare, and community development." />
+  <meta name="keywords" content="InAmigos Foundation, NGO, education, women empowerment, environment, animal welfare, community service, volunteering" />
+  <meta property="og:title" content="InAmigos Foundation - Uniting Minds for Change" />
+  <meta property="og:description" content="Join InAmigos Foundation in our mission to create lasting social impact through education, empowerment, and environmental conservation." />
+  <meta property="og:type" content="website" />
+  <title>InAmigos Foundation - Uniting Minds for Change</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader-overlay" id="loaderOverlay">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-logo-text">InAmigos</span>
+        <span class="loader-logo-sub">Foundation</span>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon">
+          <i data-lucide="heart-handshake"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">InAmigos</span>
+          <span class="logo-sub">Foundation</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#impact" class="nav-link">Impact</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Stories</a></li>
+        <li><a href="#get-involved" class="nav-link">Get Involved</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i data-lucide="moon" id="themeIcon"></i>
+        </button>
+        <a href="#get-involved" class="btn btn-primary nav-cta">Donate Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1920&q=80" alt="Volunteers working together" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content container">
+      <div class="hero-badge reveal-up">
+        <i data-lucide="award"></i>
+        <span>Registered Non-Profit Organization</span>
+      </div>
+      <h1 class="hero-title reveal-up">
+        Uniting Minds<br />
+        <span class="hero-title-accent">for Change</span>
+      </h1>
+      <p class="hero-subtitle reveal-up">
+        InAmigos Foundation is a youth-led non-profit organization committed to building a more equitable, sustainable, and compassionate world through education, empowerment, and environmental stewardship.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#get-involved" class="btn btn-primary btn-lg">
+          <i data-lucide="users"></i>
+          Become a Volunteer
+        </a>
+        <a href="#projects" class="btn btn-outline-light btn-lg">
+          <i data-lucide="heart"></i>
+          Support Our Cause
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up">
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" data-target="15000">0</span>
+          <span class="hero-stat-plus">+</span>
+          <span class="hero-stat-label">Lives Touched</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" data-target="500">0</span>
+          <span class="hero-stat-plus">+</span>
+          <span class="hero-stat-label">Active Volunteers</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" data-target="6">0</span>
+          <span class="hero-stat-plus"></span>
+          <span class="hero-stat-label">Core Programs</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" data-target="12">0</span>
+          <span class="hero-stat-plus">+</span>
+          <span class="hero-stat-label">Cities Reached</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero-scroll-hint">
+      <i data-lucide="chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <div class="about-img-main">
+            <img src="circle.webp" alt="InAmigos Foundation team" />
+          </div>
+          <div class="about-img-badge glass">
+            <i data-lucide="calendar"></i>
+            <div>
+              <strong>Est. 2019</strong>
+              <span>7+ Years of Impact</span>
+            </div>
+          </div>
+          <div class="about-img-float glass">
+            <i data-lucide="shield-check"></i>
+            <span>Certified NGO</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <div class="section-label">
+            <i data-lucide="info"></i>
+            <span>Who We Are</span>
+          </div>
+          <h2 class="section-title">Driven by Purpose,<br />Guided by Compassion</h2>
+          <p class="about-desc">
+            InAmigos Foundation is a registered non-profit organization that was born from the vision of passionate young minds who believed that small, collective actions can spark meaningful, lasting transformation in society.
+          </p>
+          <p class="about-desc">
+            We operate across six core verticals — Education, Women Empowerment, Environmental Sustainability, Animal Welfare, Community Welfare, and Skill Development — creating an integrated ecosystem of change that addresses the most pressing social challenges of our time.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="book-open"></i></div>
+              <span>Education</span>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="star"></i></div>
+              <span>Empowerment</span>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="leaf"></i></div>
+              <span>Environment</span>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="paw-print"></i></div>
+              <span>Animal Welfare</span>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="users"></i></div>
+              <span>Community</span>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i data-lucide="briefcase"></i></div>
+              <span>Skill Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline-section reveal-up">
+        <div class="section-label center">
+          <i data-lucide="clock"></i>
+          <span>Our Journey</span>
+        </div>
+        <h2 class="section-title center">Milestones That Define Us</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2019</span>
+              <h4>Foundation Established</h4>
+              <p>InAmigos Foundation was registered as a formal non-profit, starting with a small team of 12 passionate volunteers.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2020</span>
+              <h4>Bachpanshala Launched</h4>
+              <p>Our flagship education program reached its first 200 children with free learning sessions and resource support.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2021</span>
+              <h4>Prakriti Goes Citywide</h4>
+              <p>Over 5,000 saplings planted across multiple districts, partnering with municipal bodies and schools.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2022</span>
+              <h4>Udaan Women's Program</h4>
+              <p>Launched skill development workshops serving 800+ women across underserved urban and rural communities.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2023</span>
+              <h4>National Recognition</h4>
+              <p>Received state-level award for outstanding contribution to youth volunteering and social impact.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2024</span>
+              <h4>Vikas Internship Program</h4>
+              <p>Partnered with 30+ organizations to provide structured internships and career opportunities to 500+ youth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section class="projects section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">
+          <i data-lucide="layers"></i>
+          <span>Our Programs</span>
+        </div>
+        <h2 class="section-title">Six Pillars of<br />Social Transformation</h2>
+        <p class="section-subtitle">Each program is designed with precision, compassion, and measurable outcomes to ensure real impact at the grassroots level.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Bachpanshala -->
+        <div class="project-card reveal-up" style="--delay: 0.1s">
+          <div class="project-card-img">
+            <img src="kids.jpg" alt="Children studying - Bachpanshala program" />
+            <div class="project-tag">Education</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="book-open"></i>
+            </div>
+            <h3 class="project-title">Bachpanshala</h3>
+            <p class="project-desc">A dedicated initiative to provide quality education to underprivileged children, ensuring no child is denied the right to learn. Through interactive sessions, mentoring, and resource support, we nurture young minds.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>3,500+ children educated annually</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Seva -->
+        <div class="project-card reveal-up" style="--delay: 0.2s">
+          <div class="project-card-img">
+            <img src="https://images.unsplash.com/photo-1593113616828-6f22bca04804?w=600&q=80" alt="Community food distribution - Seva program" />
+            <div class="project-tag">Community</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="heart-handshake"></i>
+            </div>
+            <h3 class="project-title">Seva</h3>
+            <p class="project-desc">Rooted in the spirit of selfless service, Seva ensures food, clothing, and essential resources reach the most vulnerable members of our communities — from daily wage workers to senior citizens in need.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>5,000+ families supported per year</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Jeev -->
+        <div class="project-card reveal-up" style="--delay: 0.3s">
+          <div class="project-card-img">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80" alt="Animal welfare - Jeev program" />
+            <div class="project-tag">Animal Welfare</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="paw-print"></i>
+            </div>
+            <h3 class="project-title">Jeev</h3>
+            <p class="project-desc">Every life matters. Jeev is our commitment to the welfare of stray and injured animals — providing medical care, food, shelter, and advocacy for a world where animals are treated with dignity and compassion.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>2,000+ animals rescued and cared for</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Udaan -->
+        <div class="project-card reveal-up" style="--delay: 0.1s">
+          <div class="project-card-img">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" alt="Women empowerment - Udaan program" />
+            <div class="project-tag">Empowerment</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="star"></i>
+            </div>
+            <h3 class="project-title">Udaan</h3>
+            <p class="project-desc">Udaan empowers women with skills, knowledge, and confidence to achieve financial independence. Through vocational training, digital literacy, and entrepreneurship programs, women soar beyond boundaries.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>1,200+ women skilled and empowered</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Prakriti -->
+        <div class="project-card reveal-up" style="--delay: 0.2s">
+          <div class="project-card-img">
+            <img src="https://images.unsplash.com/photo-1542601906897-ecd9e8822f26?w=600&q=80" alt="Tree plantation - Prakriti program" />
+            <div class="project-tag">Environment</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="leaf"></i>
+            </div>
+            <h3 class="project-title">Prakriti</h3>
+            <p class="project-desc">In a world facing climate crisis, Prakriti leads large-scale tree plantation drives and environmental awareness campaigns, fostering stewardship of our planet among communities and future generations.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>10,000+ trees planted across cities</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vikas -->
+        <div class="project-card reveal-up" style="--delay: 0.3s">
+          <div class="project-card-img">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80" alt="Professional development - Vikas program" />
+            <div class="project-tag">Career Dev</div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-icon">
+              <i data-lucide="briefcase"></i>
+            </div>
+            <h3 class="project-title">Vikas</h3>
+            <p class="project-desc">Vikas bridges the gap between ambition and opportunity. Through structured internships, mentoring sessions, and industry partnerships, we equip youth with real-world skills and professional experience.</p>
+            <div class="project-impact">
+              <i data-lucide="trending-up"></i>
+              <span>600+ interns placed in partner organizations</span>
+            </div>
+            <a href="#get-involved" class="project-link">
+              Learn More <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== IMPACT SECTION ===================== -->
+  <section class="impact section" id="impact">
+    <div class="impact-bg">
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=1920&q=80" alt="Community impact" />
+      <div class="impact-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label light">
+          <i data-lucide="bar-chart-2"></i>
+          <span>Our Numbers</span>
+        </div>
+        <h2 class="section-title light">The Scale of Our Impact</h2>
+        <p class="section-subtitle light">Numbers don't tell the whole story, but they show the scale of change we are collectively building together.</p>
+      </div>
+
+      <div class="impact-counters">
+        <div class="impact-counter-card glass-dark reveal-up" style="--delay: 0.1s">
+          <div class="counter-icon">
+            <i data-lucide="users"></i>
+          </div>
+          <div class="counter-number">
+            <span class="counter" data-target="15000">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label">Beneficiaries Reached</div>
+          <div class="counter-bar">
+            <div class="counter-bar-fill" style="--width: 85%"></div>
+          </div>
+        </div>
+
+        <div class="impact-counter-card glass-dark reveal-up" style="--delay: 0.2s">
+          <div class="counter-icon">
+            <i data-lucide="tree-pine"></i>
+          </div>
+          <div class="counter-number">
+            <span class="counter" data-target="10000">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label">Trees Planted</div>
+          <div class="counter-bar">
+            <div class="counter-bar-fill" style="--width: 70%"></div>
+          </div>
+        </div>
+
+        <div class="impact-counter-card glass-dark reveal-up" style="--delay: 0.3s">
+          <div class="counter-icon">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <div class="counter-number">
+            <span class="counter" data-target="600">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label">Interns Trained</div>
+          <div class="counter-bar">
+            <div class="counter-bar-fill" style="--width: 60%"></div>
+          </div>
+        </div>
+
+        <div class="impact-counter-card glass-dark reveal-up" style="--delay: 0.4s">
+          <div class="counter-icon">
+            <i data-lucide="heart"></i>
+          </div>
+          <div class="counter-number">
+            <span class="counter" data-target="500">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label">Volunteers Engaged</div>
+          <div class="counter-bar">
+            <div class="counter-bar-fill" style="--width: 75%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact Dashboard -->
+      <div class="impact-dashboard reveal-up">
+        <div class="dashboard-card glass-dark">
+          <div class="dashboard-header">
+            <h3>Program Reach Distribution</h3>
+            <span class="dashboard-badge">2024 Data</span>
+          </div>
+          <div class="reach-bars">
+            <div class="reach-item">
+              <span class="reach-label">Bachpanshala</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 78%">
+                  <span>78%</span>
+                </div>
+              </div>
+            </div>
+            <div class="reach-item">
+              <span class="reach-label">Seva</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 92%">
+                  <span>92%</span>
+                </div>
+              </div>
+            </div>
+            <div class="reach-item">
+              <span class="reach-label">Prakriti</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 65%">
+                  <span>65%</span>
+                </div>
+              </div>
+            </div>
+            <div class="reach-item">
+              <span class="reach-label">Udaan</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 58%">
+                  <span>58%</span>
+                </div>
+              </div>
+            </div>
+            <div class="reach-item">
+              <span class="reach-label">Vikas</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 45%">
+                  <span>45%</span>
+                </div>
+              </div>
+            </div>
+            <div class="reach-item">
+              <span class="reach-label">Jeev</span>
+              <div class="reach-bar-wrap">
+                <div class="reach-bar" style="--w: 55%">
+                  <span>55%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card glass-dark">
+          <div class="dashboard-header">
+            <h3>Year-over-Year Growth</h3>
+            <span class="dashboard-badge positive">+34% in 2024</span>
+          </div>
+          <div class="growth-stats">
+            <div class="growth-item">
+              <div class="growth-value green">+48%</div>
+              <div class="growth-label">Volunteer Growth</div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-value teal">+34%</div>
+              <div class="growth-label">Beneficiaries</div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-value orange">+62%</div>
+              <div class="growth-label">Trees Planted</div>
+            </div>
+            <div class="growth-item">
+              <div class="growth-value blue">+28%</div>
+              <div class="growth-label">Partnerships</div>
+            </div>
+          </div>
+          <div class="annual-note">
+            <i data-lucide="info"></i>
+            <span>Consistent growth across all six programs since 2019</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY SECTION ===================== -->
+  <section class="gallery section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">
+          <i data-lucide="image"></i>
+          <span>Our Work in Action</span>
+        </div>
+        <h2 class="section-title">Moments of<br />Real Change</h2>
+        <p class="section-subtitle">A visual testament to our volunteers' dedication, our communities' resilience, and the transformations we witness every day.</p>
+      </div>
+
+      <div class="gallery-grid reveal-up">
+        <div class="gallery-item large" data-src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=700&q=80" alt="Volunteers in the field" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Community Outreach Drive</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-src="kids.jpg">
+          <img src="kids.jpg" alt="Children in classroom" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Bachpanshala Session</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-src="kid2.jpg">
+          <img src="kid2.jpg" alt="Children smiling" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Smiles of Joy</span>
+          </div>
+        </div>
+        <div class="gallery-item tall" data-src="kid3.jpg">
+          <img src="kid3.jpg" alt="Children playing" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Community Moments</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1593113616828-6f22bca04804?w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1593113616828-6f22bca04804?w=500&q=80" alt="Food distribution drive" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Seva Food Distribution</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&q=80" alt="Animal welfare" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Jeev Animal Care</span>
+          </div>
+        </div>
+        <div class="gallery-item large" data-src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=700&q=80" alt="Professional training" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Vikas Internship Program</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&q=80">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=500&q=80" alt="Community event" loading="lazy" />
+          <div class="gallery-overlay">
+            <i data-lucide="zoom-in"></i>
+            <span>Annual Community Event</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-overlay" id="lightboxOverlay"></div>
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose">
+          <i data-lucide="x"></i>
+        </button>
+        <button class="lightbox-prev" id="lightboxPrev">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+        <button class="lightbox-next" id="lightboxNext">
+          <i data-lucide="chevron-right"></i>
+        </button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS SECTION ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">
+          <i data-lucide="message-circle"></i>
+          <span>Real Stories</span>
+        </div>
+        <h2 class="section-title">Voices of<br />Transformation</h2>
+        <p class="section-subtitle">Hear from the people whose lives have been touched — volunteers, beneficiaries, and partners who are part of the InAmigos family.</p>
+      </div>
+
+      <div class="testimonials-carousel-wrapper reveal-up">
+        <div class="testimonials-carousel" id="testimonialsCarousel">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+            <p class="testimonial-text">Volunteering with InAmigos for the past two years has been the most fulfilling experience of my life. The Bachpanshala program has given me the chance to truly make a difference in a child's educational journey. I have grown as much as the children I teach.</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Arjun Sharma</strong>
+                <span>Volunteer, Bachpanshala Program</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+            <p class="testimonial-text">The Udaan program did not just teach me digital marketing skills — it gave me the confidence to start my own small business. Within six months of completing the workshop, I had my first clients. InAmigos literally changed the direction of my life.</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Priya Verma</strong>
+                <span>Beneficiary, Udaan Program</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+            <p class="testimonial-text">As a corporate partner, we have seen InAmigos deliver measurable impact with transparency and accountability. Their Vikas program has been an excellent pipeline for identifying talented, socially conscious young professionals for our organization.</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Vikram Nair</strong>
+                <span>Corporate Partner, TechBridge Solutions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+            <p class="testimonial-text">The Prakriti drive in our colony transformed a barren stretch into a green corridor. Seeing our children take ownership of the saplings they planted, and watching them grow year by year, is a joy that words cannot fully capture.</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Rekha Iyer</strong>
+                <span>Community Member, Prakriti Program</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+            <p class="testimonial-text">My internship with InAmigos through the Vikas program was unlike any conventional corporate internship. I worked on real projects, interacted with diverse communities, and developed both technical and human skills that no classroom could have taught me.</p>
+            <div class="testimonial-author">
+              <div>
+                <strong>Rohit Menon</strong>
+                <span>Intern, Vikas Program</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevTestimonial">
+            <i data-lucide="arrow-left"></i>
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn" id="nextTestimonial">
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GET INVOLVED SECTION ===================== -->
+  <section class="get-involved section section-alt" id="get-involved">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">
+          <i data-lucide="handshake"></i>
+          <span>Join the Movement</span>
+        </div>
+        <h2 class="section-title">There is a Place<br />for You Here</h2>
+        <p class="section-subtitle">Whether you give your time, skills, or resources — your contribution creates a ripple of change that extends far beyond what you can imagine.</p>
+      </div>
+
+      <div class="involvement-cards">
+
+        <div class="involvement-card reveal-up" style="--delay: 0.1s">
+          <div class="involvement-icon green">
+            <i data-lucide="users"></i>
+          </div>
+          <h3>Volunteer With Us</h3>
+          <p>Join our growing community of passionate volunteers. Choose a program that aligns with your skills, interests, and schedule. No prior experience required — just genuine commitment.</p>
+          <ul class="involvement-perks">
+            <li><i data-lucide="check-circle"></i> Flexible scheduling options</li>
+            <li><i data-lucide="check-circle"></i> Certificate of appreciation</li>
+            <li><i data-lucide="check-circle"></i> Access to training resources</li>
+            <li><i data-lucide="check-circle"></i> A thriving volunteer community</li>
+          </ul>
+          <button class="btn btn-primary" onclick="document.getElementById('volunteerForm').scrollIntoView({behavior:'smooth'})">
+            Apply to Volunteer
+          </button>
+        </div>
+
+        <div class="involvement-card featured reveal-up" style="--delay: 0.2s">
+          <div class="involvement-badge">Most Popular</div>
+          <div class="involvement-icon teal">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <h3>Become an Intern</h3>
+          <p>The Vikas Internship Program offers structured, project-based internships where you gain real-world exposure, industry mentoring, and a chance to contribute to meaningful social change.</p>
+          <ul class="involvement-perks">
+            <li><i data-lucide="check-circle"></i> 4–12 week structured internship</li>
+            <li><i data-lucide="check-circle"></i> Industry expert mentorship</li>
+            <li><i data-lucide="check-circle"></i> Letter of recommendation</li>
+            <li><i data-lucide="check-circle"></i> Stipend for select roles</li>
+          </ul>
+          <button class="btn btn-primary" onclick="document.getElementById('internForm').scrollIntoView({behavior:'smooth'})">
+            Apply for Internship
+          </button>
+        </div>
+
+        <div class="involvement-card reveal-up" style="--delay: 0.3s">
+          <div class="involvement-icon orange">
+            <i data-lucide="building-2"></i>
+          </div>
+          <h3>Partner With Us</h3>
+          <p>Corporate partnerships power our programs at scale. Partner with InAmigos for CSR initiatives, employee volunteering programs, or co-branded campaigns that create shared social value.</p>
+          <ul class="involvement-perks">
+            <li><i data-lucide="check-circle"></i> Customized CSR programs</li>
+            <li><i data-lucide="check-circle"></i> Impact reporting and analytics</li>
+            <li><i data-lucide="check-circle"></i> Co-branded visibility</li>
+            <li><i data-lucide="check-circle"></i> Tax exemption benefits</li>
+          </ul>
+          <button class="btn btn-primary" onclick="document.getElementById('partnerForm').scrollIntoView({behavior:'smooth'})">
+            Explore Partnership
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Registration Forms -->
+      <div class="forms-section reveal-up">
+
+        <div class="form-card" id="volunteerForm">
+          <div class="form-header">
+            <div class="form-icon"><i data-lucide="users"></i></div>
+            <div>
+              <h3>Volunteer Registration</h3>
+              <p>Start your journey with InAmigos</p>
+            </div>
+          </div>
+          <form class="ngo-form" id="volunteerFormEl" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-name">Full Name</label>
+                <input type="text" id="v-name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="v-email">Email Address</label>
+                <input type="email" id="v-email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-phone">Phone Number</label>
+                <input type="tel" id="v-phone" placeholder="+91 XXXXXXXXXX" />
+              </div>
+              <div class="form-group">
+                <label for="v-city">City</label>
+                <input type="text" id="v-city" placeholder="Your city" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="v-program">Program of Interest</label>
+              <select id="v-program">
+                <option value="">Select a program</option>
+                <option>Bachpanshala - Education</option>
+                <option>Seva - Community Welfare</option>
+                <option>Jeev - Animal Welfare</option>
+                <option>Udaan - Women Empowerment</option>
+                <option>Prakriti - Environmental Conservation</option>
+                <option>Vikas - Skill Development</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="v-message">Why do you want to volunteer?</label>
+              <textarea id="v-message" rows="3" placeholder="Tell us about your motivation..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i data-lucide="send"></i>
+              Submit Application
+            </button>
+          </form>
+        </div>
+
+        <div class="form-card" id="internForm">
+          <div class="form-header">
+            <div class="form-icon teal"><i data-lucide="graduation-cap"></i></div>
+            <div>
+              <h3>Internship Application</h3>
+              <p>Apply for the Vikas Internship Program</p>
+            </div>
+          </div>
+          <form class="ngo-form" id="internFormEl" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="i-name">Full Name</label>
+                <input type="text" id="i-name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="i-email">Email Address</label>
+                <input type="email" id="i-email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="i-college">College / Institution</label>
+                <input type="text" id="i-college" placeholder="Your institution" />
+              </div>
+              <div class="form-group">
+                <label for="i-duration">Preferred Duration</label>
+                <select id="i-duration">
+                  <option>4 Weeks</option>
+                  <option>8 Weeks</option>
+                  <option>12 Weeks</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="i-domain">Domain of Interest</label>
+              <select id="i-domain">
+                <option value="">Select a domain</option>
+                <option>Social Media and Communications</option>
+                <option>Research and Documentation</option>
+                <option>Event Management</option>
+                <option>Graphic Design and Content</option>
+                <option>Fundraising and Partnerships</option>
+                <option>Field Coordination</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="i-portfolio">Portfolio / LinkedIn (optional)</label>
+              <input type="url" id="i-portfolio" placeholder="https://..." />
+            </div>
+            <button type="submit" class="btn btn-primary teal-btn btn-block">
+              <i data-lucide="send"></i>
+              Submit Application
+            </button>
+          </form>
+        </div>
+
+        <div class="form-card" id="partnerForm">
+          <div class="form-header">
+            <div class="form-icon orange"><i data-lucide="building-2"></i></div>
+            <div>
+              <h3>Partnership Inquiry</h3>
+              <p>Explore collaboration opportunities</p>
+            </div>
+          </div>
+          <form class="ngo-form" id="partnerFormEl" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-name">Your Name</label>
+                <input type="text" id="p-name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="p-org">Organization Name</label>
+                <input type="text" id="p-org" placeholder="Company / NGO name" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-email">Business Email</label>
+                <input type="email" id="p-email" placeholder="you@company.com" required />
+              </div>
+              <div class="form-group">
+                <label for="p-type">Partnership Type</label>
+                <select id="p-type">
+                  <option>CSR Initiative</option>
+                  <option>Employee Volunteering</option>
+                  <option>Funding and Grants</option>
+                  <option>In-Kind Support</option>
+                  <option>Co-branding Campaign</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="p-message">Tell us about your vision</label>
+              <textarea id="p-message" rows="4" placeholder="Describe the partnership you have in mind..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary orange-btn btn-block">
+              <i data-lucide="send"></i>
+              Send Inquiry
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1920&q=80" alt="Together we create change" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <h2 class="cta-title">Together We Can Create<br />Lasting Change</h2>
+        <p class="cta-subtitle">The world does not change because of a single hero. It changes because of thousands of ordinary people who choose to act.</p>
+        <a href="#get-involved" class="btn btn-cta btn-lg">
+          <i data-lucide="heart-handshake"></i>
+          Join InAmigos Today
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo">
+              <div class="logo-icon">
+                <i data-lucide="heart-handshake"></i>
+              </div>
+              <div class="logo-text">
+                <span class="logo-name">InAmigos</span>
+                <span class="logo-sub">Foundation</span>
+              </div>
+            </a>
+            <p>A registered non-profit organization committed to building a more equitable, sustainable, and compassionate world through education, empowerment, and environmental stewardship.</p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">
+                <i data-lucide="facebook"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <i data-lucide="instagram"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter/X">
+                <i data-lucide="twitter"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <i data-lucide="linkedin"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube">
+                <i data-lucide="youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#projects">Our Programs</a></li>
+              <li><a href="#impact">Social Impact</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#testimonials">Stories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Get Involved</h4>
+            <ul>
+              <li><a href="#get-involved">Volunteer With Us</a></li>
+              <li><a href="#get-involved">Internship Program</a></li>
+              <li><a href="#get-involved">Corporate Partnerships</a></li>
+              <li><a href="#get-involved">Donate</a></li>
+              <li><a href="#get-involved">Spread Awareness</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <div class="contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>InAmigos Foundation, New Delhi, India - 110001</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="phone"></i>
+              <span>+91 98765 43210</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="mail"></i>
+              <span>connect@inamigosfoundation.org</span>
+            </div>
+            <div class="newsletter">
+              <h5>Stay Updated</h5>
+              <form class="newsletter-form" id="newsletterForm">
+                <input type="email" id="newsletter-email" placeholder="Your email address" required />
+                <button type="submit" aria-label="Subscribe">
+                  <i data-lucide="send"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>2025 InAmigos Foundation. All Rights Reserved. Registered Non-Profit Organization.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Annual Report</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- Form Success Toast -->
+  <div class="toast" id="toast">
+    <i data-lucide="check-circle"></i>
+    <span id="toastMsg">Your application has been submitted successfully!</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

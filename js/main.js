@@ -423,139 +423,99 @@ handleFormSubmit(
   'Thank you for your interest! Our partnerships team will reach out within 2-3 business days.'
 );
 
-// Newsletter form
-const newsletterForm = document.getElementById('newsletterForm');
-if (newsletterForm) {
-  newsletterForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const email = document.getElementById('newsletter-email');
-    if (!email.value.trim()) {
-      email.style.borderColor = '#ef4444';
-      return;
-    }
-    email.value = '';
-    showToast('You have been subscribed to InAmigos updates. Thank you!');
-  });
-}
 
-// ---- Loader Spinner CSS injection ----
-const spinStyle = document.createElement('style');
-spinStyle.textContent = `.spin { animation: spin 0.8s linear infinite; } @keyframes spin { to { transform: rotate(360deg); } }`;
-document.head.appendChild(spinStyle);
+// ---- Google Sheets Form Submission ----
 
-// ---- Re-init Lucide Icons after dynamic content ----
-function reinitIcons() {
-  if (window.lucide) {
-    lucide.createIcons();
-  }
-}
-setTimeout(reinitIcons, 100);
-setTimeout(reinitIcons, 500);
-setTimeout(reinitIcons, 2500);
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxYweKfnLAGIqjzRPa5Fq_zaktnpSwokzq9-DF6F1-q9KNCTy0LWllYKe8aHiG81-kUTw/exec"; // Replace with your Google Apps Script URL
 
-// ---- Parallax effect for hero ----
-window.addEventListener('scroll', () => {
-  const hero = document.querySelector('.hero-bg-img');
-  if (hero && window.scrollY < window.innerHeight) {
-    hero.style.transform = `scale(1) translateY(${window.scrollY * 0.3}px)`;
-  }
-}, { passive: true });
-
-// ---- Stagger animations for project cards ----
-const projectCards = document.querySelectorAll('.project-card');
-const projectObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
-
-projectCards.forEach((card, index) => {
-  card.style.opacity = '0';
-  card.style.transform = 'translateY(30px)';
-  card.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s, box-shadow 0.3s ease, border-color 0.3s ease`;
-  projectObserver.observe(card);
-});
-
-// ---- Involvement cards stagger ----
-const involveCards = document.querySelectorAll('.involvement-card');
-const involveObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
-
-involveCards.forEach((card, index) => {
-  card.style.opacity = '0';
-  card.style.transform = 'translateY(30px)';
-  card.style.transition = `opacity 0.6s ease ${index * 0.12}s, transform 0.6s ease ${index * 0.12}s, box-shadow 0.3s ease`;
-  involveObserver.observe(card);
-});
-
-// ---- Timeline items stagger ----
-const timelineItems = document.querySelectorAll('.timeline-item');
-const timelineObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
-
-timelineItems.forEach((item, index) => {
-  item.style.opacity = '0';
-  item.style.transform = 'translateY(24px)';
-  item.style.transition = `opacity 0.5s ease ${index * 0.1}s, transform 0.5s ease ${index * 0.1}s`;
-  timelineObserver.observe(item);
-});
-
-// ---- Smooth image loading ----
-document.querySelectorAll('img').forEach(img => {
-  img.style.transition = 'opacity 0.4s ease';
-  if (!img.complete) {
-    img.style.opacity = '0';
-    img.addEventListener('load', () => {
-      img.style.opacity = '1';
+async function submitToGoogleSheet(data, successMessage, formEl) {
+  try {
+    const response = await fetch(SCRIPT_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(data),
     });
-  }
-});
 
-// ---- Gallery items hover polish ----
-document.querySelectorAll('.gallery-item').forEach((item, index) => {
-  item.style.opacity = '0';
-  item.style.transform = 'scale(0.97)';
-  item.style.transition = `opacity 0.5s ease ${index * 0.07}s, transform 0.5s ease ${index * 0.07}s`;
-});
-
-const galleryObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'scale(1)';
+    if (!response.ok) {
+      throw new Error("Failed to submit");
     }
-  });
-}, { threshold: 0.05 });
 
-document.querySelectorAll('.gallery-item').forEach(item => {
-  galleryObserver.observe(item);
-});
+    formEl.reset();
+    showToast(successMessage);
 
-// ---- Keyboard Accessibility: Close dropdowns on Escape ----
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    hamburger.classList.remove('active');
-    navLinksContainer.classList.remove('open');
+  } catch (error) {
+    console.error(error);
+    showToast("Something went wrong. Please try again.");
   }
+}
+
+// Volunteer Form
+document.getElementById("volunteerFormEl")?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const form = e.target;
+
+  const data = {
+    type: "Volunteer",
+    name: document.getElementById("v-name").value,
+    email: document.getElementById("v-email").value,
+    phone: document.getElementById("v-phone").value,
+    city: document.getElementById("v-city").value,
+    program: document.getElementById("v-program").value,
+    message: document.getElementById("v-message").value
+  };
+
+  await submitToGoogleSheet(
+    data,
+    "Volunteer application submitted successfully!",
+    form
+  );
 });
 
-console.log(
-  '%c InAmigos Foundation ',
-  'background: #0d9488; color: white; font-size: 16px; font-weight: bold; padding: 6px 12px; border-radius: 4px;'
-);
-console.log('%c Uniting Minds for Change ', 'color: #0d9488; font-weight: 600;');
+// Internship Form
+document.getElementById("internFormEl")?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const form = e.target;
+
+  const data = {
+    type: "Internship",
+    name: document.getElementById("i-name").value,
+    email: document.getElementById("i-email").value,
+    college: document.getElementById("i-college").value,
+    duration: document.getElementById("i-duration").value,
+    domain: document.getElementById("i-domain").value,
+    portfolio: document.getElementById("i-portfolio").value
+  };
+
+  await submitToGoogleSheet(
+    data,
+    "Internship application submitted successfully!",
+    form
+  );
+});
+
+// Partner Form
+document.getElementById("partnerFormEl")?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const form = e.target;
+
+  const data = {
+    type: "Partner",
+    name: document.getElementById("p-name").value,
+    organization: document.getElementById("p-org").value,
+    email: document.getElementById("p-email").value,
+    partnership: document.getElementById("p-type").value,
+    message: document.getElementById("p-message").value
+  };
+
+  await submitToGoogleSheet(
+    data,
+    "Partnership inquiry submitted successfully!",
+    form
+  );
+});
+
